@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mesin Kapal Weichai TGP</title>
+<meta name="description" content="Pilih mesin kapal Weichai sesuai jenis kapal Anda. Konsultasi langsung dengan Alhentho, Makassar Branch Representative PT Traktor Gemilang Perkasa, distributor resmi Weichai di Indonesia.">
+<meta property="og:title" content="Mesin Kapal Weichai – PT Traktor Gemilang Perkasa">
+<meta property="og:description" content="Pilih mesin kapal sesuai jenis kapal. Minta penawaran lewat WhatsApp.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1f33">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1f33;--navy2:#102c47;--sea:#16405f;--amber:#f39513;--amber2:#ffbf47;--ink:#0f1b28;--mut:#56677a;--bg:#f4f7fa;--card:#fff;--line:#dde5ec;--wa:#1fae5b;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:15.5px/1.65 Poppins,Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+h1,h2,h3,button,input{font-family:Poppins,Arial,sans-serif}
+h1,h2,h3{line-height:1.2;text-wrap:balance}
+a{color:inherit}
+img{max-width:100%}
+.w{width:min(1120px,100% - 32px);margin-inline:auto}
+.nav{position:sticky;top:0;z-index:30;background:rgba(11,31,51,.94);backdrop-filter:blur(10px);color:#fff}
+.nav .w{display:flex;align-items:center;justify-content:space-between;height:76px;gap:12px}
+.logo{display:flex;align-items:center}
+.logo img{height:54px;width:auto;display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+.nav nav{display:none;gap:26px;font-size:16.5px;font-weight:500}
+.burger{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;cursor:pointer}
+.burger svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round}
+.nav.open nav{display:grid;position:absolute;left:0;right:0;top:76px;background:rgba(11,31,51,.98);padding:8px 16px 18px;gap:0;border-top:1px solid rgba(255,255,255,.1)}
+.nav.open nav a{padding:13px 4px;border-bottom:1px solid rgba(255,255,255,.08);font-size:15px}
+.nav nav a{text-decoration:none;opacity:.85}.nav nav a:hover{opacity:1;color:var(--amber2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;font:600 14.5px Poppins,Arial,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 22px rgba(31,174,91,.35)}
+.btn-line{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.btn-amber{background:var(--amber);color:var(--navy)}
+/* hero hidup */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(180deg,#071727 0,#0f2d49 55%,#1a5276 100%);padding:52px 0 205px;min-height:600px}
+.hero .hg{position:relative;z-index:5;display:grid;gap:28px}
+.hl{display:grid;gap:24px;align-content:start}
+.tag{display:inline-block;padding:6px 14px;border:1px solid rgba(255,191,71,.55);color:var(--amber2);border-radius:999px;font-size:12.5px;font-weight:500;width:fit-content}
+.hero h1{font-size:clamp(27px,6vw,48px);font-weight:700;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p{max-width:560px;color:#c8d6e3;font-size:16px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:grid;grid-template-columns:repeat(3,auto);gap:10px;max-width:560px;justify-content:start}
+.stats div{padding:11px 13px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(4px)}
+.stats b{display:block;font:700 clamp(14px,4vw,19px) Poppins,Arial,sans-serif;color:var(--amber2);line-height:1.3;white-space:nowrap}
+.stats span{font-size:12px;color:#b9c9d8;line-height:1.3;display:block}
+.scene{position:absolute;inset:0;z-index:1;pointer-events:none}
+.sun{position:absolute;right:8%;top:70px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,rgba(255,191,71,.28),rgba(243,149,19,.08) 55%,transparent 70%);animation:glow 6s ease-in-out infinite}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.6;animation:tw 3s ease-in-out infinite}
+.cloud{position:absolute;height:26px;width:120px;border-radius:99px;background:rgba(255,255,255,.04);animation:cl linear infinite}
+.cloud::after{content:"";position:absolute;left:24px;top:-12px;width:54px;height:30px;border-radius:50%;background:inherit}
+.c1{top:120px;animation-duration:70s}.c2{top:210px;animation-duration:95s;animation-delay:-40s;transform:scale(.7)}
+.phin{position:absolute;left:50%;margin-left:-72px;bottom:54px;width:144px;z-index:2;opacity:.95}
+.rock{animation:rock 5.2s ease-in-out infinite;transform-origin:50% 92%}
+.phin svg{width:100%;display:block;overflow:visible}
+.flag{animation:flag 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:left center}
+@keyframes rock{0%,100%{transform:rotate(-3.2deg) translateY(0)}50%{transform:rotate(3.2deg) translateY(-5px)}}
+@keyframes flag{50%{transform:scaleX(.82) skewY(4deg)}}
+.vsl{position:absolute;z-index:2;opacity:.97;animation:sail 11s ease-in-out infinite alternate}
+.vsl svg{width:100%;display:block;overflow:visible}
+.fish{left:2%;width:112px;bottom:56px}
+.tug{right:2%;width:112px;bottom:46px;animation-duration:13s;animation-delay:-4s}
+.r2{animation-duration:6.2s;animation-delay:-2s;transform-origin:50% 90%}
+.r3{animation-name:rock2;animation-duration:7s;animation-delay:-1s;transform-origin:50% 88%}
+.far{position:absolute;z-index:1;bottom:150px;left:0;width:58px;opacity:.38;animation:far 90s linear infinite}
+.far svg{display:block;width:100%}
+.wk{transform-box:fill-box;transform-origin:center;animation:wk 3.2s ease-in-out infinite}
+.smk circle{opacity:0;animation:smk 4s ease-out infinite}
+.smk .s2{animation-delay:-1.4s}.smk .s3{animation-delay:-2.7s}
+@keyframes sail{to{transform:translateX(9px)}}
+@keyframes rock2{0%,100%{transform:rotate(-1.8deg) translateY(0)}50%{transform:rotate(1.8deg) translateY(-3px)}}
+@keyframes far{from{transform:translateX(110vw)}to{transform:translateX(-120px)}}
+@keyframes wk{50%{transform:scaleX(1.08);opacity:.3}}
+@keyframes smk{0%{opacity:.5;transform:translate(0,0) scale(.6)}100%{opacity:0;transform:translate(26px,-34px) scale(2.1)}}
+.eng{position:relative;width:min(380px,88%);display:grid;gap:4px;justify-items:center;justify-self:center;animation:flo2 6s ease-in-out infinite}
+.eng img{width:100%;height:auto;display:block;filter:drop-shadow(0 20px 28px rgba(0,0,0,.5)) drop-shadow(0 0 36px rgba(90,160,230,.28))}
+.engcap{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);color:#fff;border-radius:999px;padding:7px 16px;font:600 12.5px Poppins,Arial,sans-serif;text-align:center}
+.engcap b{color:var(--amber2);font-weight:600}
+@keyframes flo2{50%{transform:translateY(-8px)}}
+.wv{position:absolute;left:0;bottom:0;width:200%;animation:drift linear infinite}
+.wv svg{display:block;width:100%;height:100%}
+.w1{height:150px;animation-duration:22s;opacity:.55;bottom:62px}
+.w1 path{fill:#2a6f9b}
+.w2{height:130px;animation-duration:15s;animation-direction:reverse;opacity:.8;bottom:34px;z-index:3}
+.w2 path{fill:#1b5379}
+.w3{height:100px;animation-duration:10s;bottom:0;z-index:3}
+.w3 path{fill:#f4f7fa}
+.foam{position:absolute;left:0;right:0;bottom:0;height:3px}
+@keyframes drift{to{transform:translateX(-50%)}}
+@keyframes cl{from{transform:translateX(-200px)}to{transform:translateX(110vw)}}
+@keyframes glow{50%{transform:scale(1.12);opacity:.8}}
+@keyframes tw{50%{opacity:.1}}
+section{padding:68px 0}
+.kick{font:600 12.5px Poppins,Arial,sans-serif;letter-spacing:1.3px;text-transform:uppercase;color:#d17a00;margin-bottom:8px}
+h2{font-size:clamp(25px,4.6vw,38px);font-weight:700}
+.lead{color:var(--mut);max-width:640px;margin-top:10px}
+.lead.wide{max-width:none;text-wrap:balance}
+.hero h1 .ln{display:block}
+/* pemilih */
+.pick{display:grid;gap:20px;margin-top:28px}
+.chips{display:grid;gap:10px;align-content:start}
+.chip{width:100%;padding:13px 20px;border-radius:16px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font:500 14px Poppins,Arial,sans-serif;cursor:pointer;transition:.15s;text-align:left}
+.chip:hover{border-color:var(--amber)}
+.chip[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.res{background:linear-gradient(160deg,var(--navy),var(--sea));color:#fff;border-radius:22px;padding:26px;display:grid;gap:16px;box-shadow:0 20px 50px rgba(11,31,51,.25)}
+.res .big{font:700 clamp(28px,6vw,44px) Poppins,Arial,sans-serif;color:var(--amber2);line-height:1.15}
+.res .ser{display:flex;flex-wrap:wrap;gap:8px}
+.res .ser span{padding:6px 12px;border-radius:8px;background:rgba(255,255,255,.12);font:600 13.5px Poppins,Arial,sans-serif}
+.res p{color:#c8d6e3;font-size:14.5px}
+.note{font-size:12.5px;color:var(--mut);margin-top:14px}
+.res .note{color:#9fb4c7;margin:0}
+.bar{height:10px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--amber2),var(--amber));transition:width .5s}
+/* katalog */
+.grid{display:grid;gap:16px;margin-top:28px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.2s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(11,31,51,.12);border-color:var(--amber)}
+.foto{position:relative;aspect-ratio:4/3;background:#f3f6f9;display:grid;place-items:center;overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.card:hover .foto img{transform:scale(1.07)}
+.foto.nofoto::before{content:attr(data-s);font:700 34px Poppins,Arial,sans-serif;color:#c3d3e0;letter-spacing:-1px}
+.cb{padding:16px 18px 20px}
+.card h3{font-size:18px;font-weight:600}
+.card .ps{font:600 14px Poppins,Arial,sans-serif;color:#d17a00;margin:2px 0 6px}
+.card p{font-size:13.5px;color:var(--mut);line-height:1.55}
+.badge{display:inline-block;margin-bottom:8px;padding:3px 10px;border-radius:6px;background:#e8f1f8;color:var(--sea);font-size:11.5px;font-weight:600}
+.badge.m{background:#fff0d6;color:#9a5a00}
+.band{background:#fff}
+.tabw{overflow-x:auto;margin-top:22px;border:1px solid var(--line);border-radius:16px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
+th,td{padding:11px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--navy);color:#fff;font-weight:600;font-size:12.5px}
+tbody tr:nth-child(even){background:#f7fafc}
+tr:last-child td{border-bottom:0}
+.gen{display:grid;gap:18px;align-items:center}
+.gimg{display:flex;gap:12px}
+.gimg figure{position:relative;flex:1;margin:0;border:1px solid var(--line);border-radius:16px;aspect-ratio:4/3;overflow:hidden;background:#f3f6f9}
+.gimg img{width:100%;height:100%;object-fit:cover;display:block}
+.gimg figcaption{position:absolute;left:10px;top:10px;font:600 11.5px Poppins,Arial,sans-serif;background:rgba(11,31,51,.82);color:#fff;border-radius:999px;padding:4px 11px}
+.sup{display:grid;gap:10px;margin-top:26px;grid-template-columns:repeat(2,1fr)}
+.sup a{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;background:#fff;border:1px solid var(--line);text-decoration:none;font-weight:500;font-size:14px;transition:.15s}
+.sup a:hover{border-color:var(--amber);transform:translateY(-2px)}
+.sup i{flex:none;width:34px;height:34px;border-radius:10px;background:#fff0d6;display:grid;place-items:center;font-style:normal;font-weight:700;color:#9a5a00;font-size:13px}
+/* kenapa */
+.why{background:linear-gradient(160deg,#08182a,#12385a);color:#fff;position:relative;overflow:hidden}
+.why::before{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(243,149,19,.28),transparent 70%)}
+.why .w{position:relative}
+.why h2{color:#fff;max-width:none}
+.why .story{max-width:none;margin-top:16px;color:#c9d8e6;font-size:16.5px;line-height:1.8}
+.why .story strong{color:var(--amber2);font-weight:600}
+.pill3{display:grid;gap:14px;margin-top:34px}
+.pill3 div{padding:22px;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(4px)}
+.pill3 em{font:700 30px Poppins,Arial,sans-serif;font-style:normal;color:var(--amber);opacity:.9;display:block;line-height:1}
+.pill3 b{display:block;font:600 17px Poppins,Arial,sans-serif;margin:10px 0 4px}
+.pill3 .orig{display:flex;gap:8px;align-items:flex-start;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.14);font:600 13px/1.5 Poppins,Arial,sans-serif;color:var(--amber2)}
+.pill3 .orig svg{flex:none;width:17px;height:17px;margin-top:2px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.pill3 span{color:#bccbd9;font-size:14px;line-height:1.6}
+.janji{margin-top:30px;padding:24px;border-radius:20px;background:var(--amber);color:var(--navy)}
+.janji h3{font-size:19px;margin-bottom:10px}
+.janji ol{list-style:none;padding:0;display:grid;gap:12px;counter-reset:s}
+.janji li{display:flex;gap:12px;font-size:14px;line-height:1.55;counter-increment:s}
+.janji li::before{content:counter(s);flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--navy);color:var(--amber2);font-weight:600;font-size:13px;margin-top:1px}
+.janji li b{display:block;font-weight:600;font-size:14.5px}
+/* peta */
+.mapw{margin-top:28px;display:grid;gap:18px}
+.map{position:relative;border-radius:22px;background:linear-gradient(160deg,#0d2842,#16405f);overflow:hidden;box-shadow:0 18px 44px rgba(11,31,51,.2)}
+.map svg{display:block;width:100%;height:auto}
+.land{fill:#2f6b99;stroke:#5a9cc9;stroke-width:.8}
+.route{fill:none;stroke:rgba(255,191,71,.5);stroke-width:1.4;stroke-dasharray:5 6;animation:dash 14s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-110}}
+.pin circle.d{fill:var(--amber2);stroke:#fff;stroke-width:2}
+.pin text{font:600 16px Poppins,Arial,sans-serif;fill:#fff}
+.pin .ring{fill:none;stroke:var(--amber2);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:ping 2.2s ease-out infinite}
+.pin.me .d{fill:#1fae5b;stroke-width:3;filter:drop-shadow(0 0 8px rgba(31,174,91,.9))}
+.pin.me .ring{stroke:#1fae5b}
+.pin a{cursor:pointer}
+@keyframes ping{0%{transform:scale(.6);opacity:1}100%{transform:scale(3);opacity:0}}
+.kl2{display:grid;gap:12px}
+.map svg{min-height:200px}
+.kt{padding:16px 18px;border-radius:16px;background:#fff;border:1px solid var(--line);display:grid;gap:2px}
+.kt.me{border-color:var(--amber);background:#fffaf0}
+.kt b{font-weight:600}
+.kt span{font-size:13px;color:var(--mut);line-height:1.5}
+.kt a{font-size:13px;font-weight:600;color:#d17a00;text-decoration:none;margin-top:4px}
+/* kontak */
+.kontak{background:linear-gradient(180deg,var(--navy2),var(--navy));color:#fff;overflow:hidden}
+.kontak .w{display:grid;gap:34px;align-items:center}
+.kontak h2{color:#fff}
+.kontak .role{color:var(--amber2);font-weight:600;margin:4px 0 14px}
+.pw{position:relative;justify-self:center;width:min(330px,84%);aspect-ratio:700/1112}
+.pw::before{content:"";position:absolute;left:4%;right:4%;bottom:0;height:74%;border-radius:200px 200px 28px 28px;background:linear-gradient(160deg,var(--amber2),var(--amber) 55%,#c46f00);box-shadow:0 24px 60px rgba(0,0,0,.4)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pw img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:bottom;z-index:2;filter:drop-shadow(0 10px 18px rgba(0,0,0,.35));animation:flo 5s ease-in-out infinite}
+@keyframes flo{50%{transform:translateY(-6px)}}
+.chipf{position:absolute;z-index:3;background:#fff;color:var(--ink);padding:8px 14px;border-radius:999px;font:600 12.5px Poppins,Arial,sans-serif;box-shadow:0 10px 24px rgba(0,0,0,.25);display:flex;align-items:center;gap:8px}
+.chipf.a{left:-4%;bottom:12%}.chipf.b{right:-6%;top:56%;background:var(--navy);color:#fff}
+.chipf i{width:9px;height:9px;border-radius:50%;background:var(--wa);animation:pu 1.6s infinite}
+@keyframes pu{0%{box-shadow:0 0 0 0 rgba(31,174,91,.6)}100%{box-shadow:0 0 0 10px rgba(31,174,91,0)}}
+footer{padding:28px 0;font-size:12.5px;color:#8aa0b4;background:#08172a;text-align:center}
+footer .logo{display:inline-flex;margin-bottom:12px}
+footer a{color:var(--amber2)}
+.float{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;display:grid;gap:12px;justify-items:end}
+.float a{position:relative;display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;color:#fff;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.32);transition:transform .2s}
+.float a:hover{transform:scale(1.1)}
+.float svg{width:26px;height:26px;fill:currentColor}
+.float .fw{background:var(--wa);animation:pu 2s infinite}
+.float .ft{background:var(--amber);color:var(--navy)}
+.float .fe{background:#2f6fb3}
+.float a span{position:absolute;right:64px;white-space:nowrap;background:var(--navy);color:#fff;padding:6px 12px;border-radius:999px;font:500 12.5px Poppins,Arial,sans-serif;opacity:0;pointer-events:none;transform:translateX(8px);transition:.2s}
+.float a:hover span{opacity:1;transform:none}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+@media(min-width:760px){
+.nav nav{display:flex}
+.burger{display:none}
+.hero{padding:72px 0 215px;min-height:640px}
+.phin{left:calc(78% - 115px);right:auto;margin-left:0;width:230px;bottom:52px}
+.fish{left:calc(17% - 105px);right:auto;width:210px;bottom:58px}
+.tug{left:calc(48% - 110px);right:auto;width:220px;bottom:44px}
+.far{bottom:158px;width:70px}
+.hg{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center}
+.eng{width:min(500px,100%);justify-self:end;margin-top:60px}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pill3{grid-template-columns:repeat(3,1fr)}
+.pick{grid-template-columns:1fr 1fr;align-items:start}
+.gen{grid-template-columns:1.2fr 1fr}
+.sup{grid-template-columns:repeat(5,1fr)}
+.kl2{grid-template-columns:repeat(3,1fr)}
+.kontak .w{grid-template-columns:.9fr 1.1fr;gap:56px}
+}
+/* katalog ringkas */
+.card.hid{display:none}
+@keyframes pop{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.card.pop{animation:pop .55s cubic-bezier(.2,.7,.2,1) both}
+.more{display:flex;justify-content:center;margin-top:26px}
+.more button{display:inline-flex;align-items:center;gap:10px;font:600 15px Poppins,Arial,sans-serif;color:var(--navy);background:#fff;border:1.5px solid var(--navy);border-radius:999px;padding:13px 28px;cursor:pointer;transition:.2s}
+.more button:hover{background:var(--navy);color:#fff;transform:translateY(-2px);box-shadow:0 10px 24px rgba(11,31,51,.18)}
+.more button svg{width:16px;height:16px;transition:transform .25s}
+.more button[aria-expanded=true] svg{transform:rotate(180deg)}
+.gen{margin-bottom:0}
+/* kontak elegan */
+.kl{display:grid;gap:12px;margin:22px 0;grid-template-columns:minmax(0,1fr)}
+.kc{--c:#f59e0b;--cs:245,158,11;display:grid;grid-template-columns:46px minmax(0,1fr) 20px;gap:14px;align-items:center;padding:14px 18px 14px 14px;border-radius:16px;background:linear-gradient(135deg,rgba(var(--cs),.16),rgba(var(--cs),.04));border:1px solid rgba(var(--cs),.45);text-decoration:none;color:#fff;transition:.2s}
+.kc i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--c);color:#fff;box-shadow:0 6px 16px rgba(var(--cs),.35)}
+.kc i svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.kc small{display:block;font:600 11px Poppins,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#9fb4c7;margin-bottom:2px}
+.kc b{display:block;font:500 16px Poppins,Arial,sans-serif;overflow-wrap:anywhere}
+.kc>svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.35;transition:.2s}
+.kc:hover{border-color:var(--c);background:linear-gradient(135deg,rgba(var(--cs),.26),rgba(var(--cs),.08));transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.25)}
+.kc:hover>svg{opacity:1;transform:translateX(3px);stroke:var(--c)}
+.kc.wa{--c:#25d366;--cs:37,211,102}
+.kc.tel{--c:#f59e0b;--cs:245,158,11}
+.kc.em{--c:#3b82f6;--cs:59,130,246}
+.kc.web{--c:#8b5cf6;--cs:139,92,246}
+.kc.wa i svg{fill:currentColor;stroke:none}
+.kl{max-width:560px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media(min-width:1100px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="w">
+  <a class="logo" href="#atas" aria-label="PT Traktor Gemilang Perkasa"><img src="aset/logo-tgp.png" alt="PT Traktor Gemilang Perkasa" width="1200" height="516"></a>
+  <nav><a href="#pilih">Pilih Mesin</a><a href="#katalog">Katalog</a><a href="#genset">Genset</a><a href="#kenapa">Kenapa TGP</a><a href="#lokasi">Lokasi</a><a href="#kontak">Kontak</a></nav>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+
+<main id="atas">
+<div class="hero">
+  <div class="scene" aria-hidden="true">
+    <div class="sun"></div>
+    <i class="star" style="left:8%;top:60px"></i><i class="star" style="left:22%;top:130px;animation-delay:-1s"></i><i class="star" style="left:46%;top:48px;animation-delay:-2s"></i><i class="star" style="left:63%;top:110px;animation-delay:-.5s"></i><i class="star" style="left:90%;top:210px;animation-delay:-1.5s"></i>
+    <div class="cloud c1"></div><div class="cloud c2"></div>
+    <div class="far"><svg viewBox="0 0 120 50"><path d="M4 30L30 34H112L108 44H16Q8 44 4 30Z" fill="#0b2238"/><rect x="50" y="18" width="36" height="16" rx="3" fill="#0b2238"/><rect x="58" y="10" width="20" height="9" rx="2" fill="#0b2238"/></svg></div>
+    <div class="phin"><div class="rock">
+      <svg viewBox="0 0 400 250">
+        <g stroke="rgba(255,255,255,.4)" stroke-width="1" fill="none"><path d="M140 22L22 138"/><path d="M140 22L300 156"/><path d="M262 42L330 150"/><path d="M140 22L262 42"/></g>
+        <line x1="140" y1="20" x2="140" y2="170" stroke="#4a2e18" stroke-width="5"/><line x1="262" y1="40" x2="262" y2="160" stroke="#4a2e18" stroke-width="5"/>
+        <line x1="14" y1="130" x2="118" y2="166" stroke="#4a2e18" stroke-width="4" stroke-linecap="round"/>
+        <polygon points="144,24 210,66 150,96" fill="#f5ead3" stroke="#d9c6a0" stroke-width="1.2"/>
+        <polygon points="146,98 232,150 222,168 146,168" fill="#f2e5c9" stroke="#d9c6a0" stroke-width="1.2"/>
+        <polygon points="136,84 56,128 108,142" fill="#e8d8b8" stroke="#d9c6a0" stroke-width="1.2"/>
+        <polygon points="136,100 82,150 128,160" fill="#efe0c0" stroke="#d9c6a0" stroke-width="1.2"/>
+        <polygon points="266,44 322,88 270,104" fill="#f5ead3" stroke="#d9c6a0" stroke-width="1.2"/>
+        <polygon points="266,108 326,146 318,160 266,160" fill="#f2e5c9" stroke="#d9c6a0" stroke-width="1.2"/>
+        <polygon class="flag" points="140,20 164,26 140,32" fill="#e63946"/>
+        <rect x="232" y="116" width="112" height="6" rx="2" fill="#3f2716"/><g stroke="#3f2716" stroke-width="2"><line x1="238" y1="122" x2="238" y2="140"/><line x1="290" y1="122" x2="290" y2="140"/><line x1="338" y1="122" x2="338" y2="140"/></g>
+        <rect x="236" y="140" width="106" height="30" rx="3" fill="#c8641c"/>
+        <g fill="#ffd98a"><rect x="244" y="148" width="14" height="10"/><rect x="266" y="148" width="14" height="10"/><rect x="288" y="148" width="14" height="10"/><rect x="310" y="148" width="14" height="10"/></g>
+        <path d="M18 138L90 172H352Q362 172 358 160L352 184Q336 214 286 218H134Q84 210 58 178Z" fill="#e8742a"/>
+        <path d="M44 156L96 176H356L355 186H90Z" fill="#0f6e73"/>
+        <path d="M70 196Q100 212 134 218H286Q330 214 346 190L352 184H100Z" fill="#a8391d"/>
+      </svg>
+    </div></div>
+    <div class="vsl fish"><div class="rock r2">
+      <svg viewBox="0 0 400 190" role="presentation">
+        <ellipse class="wk" cx="200" cy="154" rx="170" ry="5" fill="#fff" opacity=".18"/>
+        <path d="M14 96L120 112H376L366 152H46Q30 152 24 128Z" fill="#f0b323"/>
+        <path d="M16 100L120 116H376L375 124H118L22 108Z" fill="#1d7a5a"/>
+        <path d="M46 152Q30 152 24 128L22 108L118 124H375L366 152Z" fill="#d99a14"/>
+        <rect x="186" y="62" width="156" height="50" rx="8" fill="#f4f7fa"/>
+        <rect x="196" y="72" width="136" height="20" rx="4" fill="#12293f"/>
+        <g fill="#2c4a66"><rect x="204" y="75" width="22" height="14" rx="2"/><rect x="232" y="75" width="22" height="14" rx="2"/><rect x="260" y="75" width="22" height="14" rx="2"/><rect x="288" y="75" width="22" height="14" rx="2"/></g>
+        <path d="M196 38H338L328 62H206Z" fill="#fff"/>
+        <rect x="214" y="44" width="106" height="12" rx="3" fill="#12293f"/>
+        <path d="M190 36H346L338 42H198Z" fill="#dfe7ee"/>
+        <g fill="#fff" stroke="#c9d3dc" stroke-width="1"><circle cx="236" cy="26" r="9"/><circle cx="262" cy="22" r="10"/><circle cx="290" cy="27" r="8"/></g>
+        <line x1="262" y1="12" x2="262" y2="-4" stroke="#cfd8e0" stroke-width="2"/>
+        <g stroke="#d94a3a" stroke-width="5" stroke-linecap="round"><line x1="96" y1="112" x2="132" y2="52"/><line x1="150" y1="112" x2="132" y2="52"/><line x1="132" y1="52" x2="132" y2="40"/></g>
+        <polygon class="flag" points="132,40 154,45 132,50" fill="#e63946"/>
+        <g fill="#161b22" stroke="#2c333d" stroke-width="3"><circle cx="170" cy="132" r="9"/><circle cx="318" cy="132" r="9"/></g>
+      </svg>
+    </div></div>
+    <div class="vsl tug"><div class="rock r3">
+      <svg viewBox="0 -36 400 266" role="presentation">
+        <ellipse class="wk" cx="200" cy="196" rx="180" ry="5" fill="#fff" opacity=".18"/>
+        <path d="M8 118Q12 98 40 96H362Q382 96 386 110L378 152Q366 190 330 196H74Q36 188 22 150Z" fill="#d63b2d"/>
+        <path d="M40 96H362Q382 96 386 110L384 124H12Q12 100 40 96Z" fill="#e5493a"/>
+        <rect x="96" y="56" width="212" height="42" rx="4" fill="#a9b3bd"/>
+        <rect x="108" y="66" width="188" height="14" rx="3" fill="#2c4a66"/>
+        <g fill="#f4f7fa" opacity=".9"><rect x="116" y="69" width="14" height="8"/><rect x="140" y="69" width="14" height="8"/><rect x="164" y="69" width="14" height="8"/><rect x="188" y="69" width="14" height="8"/></g>
+        <rect x="146" y="20" width="118" height="38" rx="4" fill="#f4f7fa"/>
+        <rect x="156" y="28" width="98" height="14" rx="3" fill="#12293f"/>
+        <rect x="136" y="12" width="138" height="10" rx="3" fill="#d63b2d"/>
+        <line x1="205" y1="12" x2="205" y2="-26" stroke="#cfd8e0" stroke-width="3"/>
+        <polygon class="flag" points="205,-26 236,-21 205,-15" fill="#f4f7fa" stroke="#c9d3dc" stroke-width="1"/>
+        <rect x="272" y="28" width="20" height="30" rx="2" fill="#7e8a96"/><rect x="270" y="24" width="24" height="6" rx="2" fill="#4a5560"/>
+        <g class="smk" fill="#cfd8e0"><circle cx="282" cy="18" r="6"/><circle class="s2" cx="282" cy="18" r="6"/><circle class="s3" cx="282" cy="18" r="6"/></g>
+        <g fill="#14181e" stroke="#2f3640" stroke-width="3"><circle cx="36" cy="140" r="10"/><circle cx="64" cy="152" r="10"/><circle cx="96" cy="154" r="10"/><circle cx="128" cy="154" r="10"/><circle cx="160" cy="154" r="10"/><circle cx="192" cy="154" r="10"/><circle cx="224" cy="154" r="10"/><circle cx="256" cy="154" r="10"/><circle cx="288" cy="154" r="10"/><circle cx="320" cy="154" r="10"/><circle cx="352" cy="146" r="10"/></g>
+      </svg>
+    </div></div>
+    <div class="wv w1"><svg viewBox="0 0 2880 150" preserveAspectRatio="none"><path d="M0 70C180 25 360 115 720 70S1260 25 1440 70C1620 25 1800 115 2160 70S2700 25 2880 70V150H0Z"/></svg></div>
+    <div class="wv w2"><svg viewBox="0 0 2880 130" preserveAspectRatio="none"><path d="M0 60C200 100 380 20 720 60S1240 100 1440 60C1640 100 1820 20 2160 60S2680 100 2880 60V130H0Z"/></svg></div>
+    <div class="wv w3"><svg viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0 50C160 18 340 82 720 50S1280 18 1440 50C1600 18 1780 82 2160 50S2720 18 2880 50V100H0Z"/></svg></div>
+  </div>
+  <div class="w hg">
+    <div class="hl">
+    <span class="tag">Distributor Resmi Weichai · Cabang Makassar</span>
+    <h1><span class="ln">Mesin Kapal yang Tepat,</span> <em>Tenaga yang Pas</em> untuk Setiap Pelayaran</h1>
+    <p>Dari perahu nelayan, kapal wisata Phinisi, sampai tugboat.<br>Pilih model mesin sesuai jenis kapal Anda, lalu konsultasikan langsung dengan kami. Kami dampingi sampai mesin terpasang.</p>
+    <div class="cta">
+      <a class="btn btn-wa" href="https://wa.me/6285190008494?text=Halo%20Pak%20Alhentho%2C%20saya%20ingin%20minta%20penawaran%20mesin%20kapal%20Weichai." target="_blank" rel="noopener">Minta Penawaran via WhatsApp</a>
+      <a class="btn btn-line" href="#pilih">Cari Mesin untuk Kapal Saya</a>
+    </div>
+    <div class="stats">
+      <div><b>82–1500 PS</b><span>Daya Mesin Penggerak</span></div>
+      <div><b>16–900 kW</b><span>Daya Genset</span></div>
+      <div><b>3</b><span>Kota Layanan</span></div>
+    </div>
+    </div>
+    <div class="eng" id="eng">
+      <img id="engimg" src="aset/mesin/x6170.webp" alt="Mesin kapal Weichai X6170" width="1000" height="812">
+      <span class="engcap" id="engcap">Weichai <b>X6170</b> · 350–835 PS</span>
+    </div>
+  </div>
+  </div>
+
+<section id="pilih"><div class="w">
+  <div class="kick">Panduan Memilih</div>
+  <h2>Kapal Anda Termasuk yang Mana?</h2>
+  <p class="lead wide">Pilih jenis kapal, kami tampilkan kisaran tenaga dan seri Weichai yang biasa dipertimbangkan.</p>
+  <div class="pick">
+    <div class="chips" id="chips" role="group" aria-label="Jenis kapal"></div>
+    <div class="res" id="res" aria-live="polite"></div>
+  </div>
+  <p class="note">* Estimasi umum sebagai panduan awal. Pilihan akhir bergantung pada bobot, kecepatan, bentuk lambung, dan jumlah mesin. Konfirmasi kembali dengan tim teknis atau Marine Consultant Anda.</p>
+</div></section>
+
+<section class="band" id="katalog"><div class="w">
+  <div class="kick">Katalog</div>
+  <h2>Mesin Penggerak Kapal Weichai</h2>
+  <p class="lead wide">Seri high speed untuk kapal cepat dan ringan; medium speed untuk kerja berat dan jam operasi panjang.</p>
+  <div class="grid" id="kat"></div>
+  <div class="more"><button type="button" id="more" aria-expanded="false" aria-controls="kat"><span>Tampilkan Lainnya</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button></div>
+  <p class="note">Daya mesin dalam PS (tenaga kuda metrik), 1 PS ≈ 0,74 kW. Data dan foto mengacu pada situs resmi pttgp.co.id.</p>
+</div></section>
+
+<section id="genset"><div class="w">
+  <div class="gen">
+    <div>
+      <div class="kick">Listrik di Atas Kapal</div>
+      <h2>Marine Genset 16 – 900 kW</h2>
+      <p class="lead">Genset kapal 50 Hz, 400 V, 3 fasa brushless, 1500 rpm.<br>Tersedia tipe terbuka (open) dan berkanopi peredam suara (silence). Berikut sebagian model rentang 16–300 kW.</p>
+    </div>
+    <div class="gimg">
+      <figure><img src="aset/katalog/genset-open.webp" alt="Weichai Marine Open Generator Set" width="800" height="600" loading="lazy" data-fb><figcaption>Open Type</figcaption></figure>
+      <figure><img src="aset/katalog/genset-silence.webp" alt="Weichai Marine Silence Generator Set" width="800" height="600" loading="lazy" data-fb><figcaption>Silence Type</figcaption></figure>
+    </div>
+  </div>
+  <div class="tabw"><table><thead><tr><th>Model</th><th>kW</th><th>kVA</th><th>Mesin</th><th>Daya Mesin (kW)</th></tr></thead><tbody id="gs"></tbody></table></div>
+  <p class="note">Rentang 400–900 kW tersedia juga. Brosur per model: minta ke sales.</p>
+  <div class="sup" id="sup"></div>
+</div></section>
+
+<section class="why" id="kenapa"><div class="w">
+  <div class="kick" style="color:var(--amber2)">Kenapa TGP</div>
+  <h2>Mitra yang Menemani Kapal Anda Berlayar</h2>
+  <p class="story">Memilih mesin kapal adalah keputusan penting, dan kami ingin Anda merasa tenang saat membelinya.<br>Sebagai distributor resmi Weichai, TGP membantu Anda menemukan mesin yang cocok dengan kapal dan kebutuhan Anda, lalu tetap mendampingi setelah mesin terpasang.</p>
+  <div class="pill3">
+    <div><em>01</em><b>Distributor Resmi Weichai</b><span>Sebagai distributor, kami memasok mesin Weichai langsung dari pabrik, sehingga mutu terjaga dan ketersediaan unit serta suku cadang lebih terjamin.</span></div>
+    <div><em>02</em><b>Cabang Strategis</b><span>Cabang kami di Makassar dan Manado melayani pelanggan di kawasan Indonesia Timur, dengan konsultasi dan layanan yang lebih dekat dan responsif.</span></div>
+    <div><em>03</em><b>Pendampingan Purna Jual</b><span>Dukungan kami tidak berhenti setelah mesin terpasang. Tersedia suku cadang, aksesori, dan layanan purna jual agar kapal Anda tetap optimal.</span></div>
+  </div>
+  <div class="janji">
+    <h3>Cara Memesan Itu Mudah</h3>
+    <ol>
+      <li><span><b>Ceritakan Kebutuhan Anda</b>Sampaikan jenis kapal, ukuran, dan pemakaian lewat WhatsApp.</span></li>
+      <li><span><b>Terima Rekomendasi dan Penawaran</b>Sales kami menyiapkan pilihan mesin yang sesuai.</span></li>
+      <li><span><b>Mesin Siap, Kami Dampingi</b>Dukungan purna jual tersedia setelah mesin terpasang.</span></li>
+    </ol>
+  </div>
+</div></section>
+
+<section id="lokasi"><div class="w">
+  <div class="kick">Jaringan Kantor</div>
+  <h2>Kami Ada di Kota Pelabuhan Anda</h2>
+  <p class="lead">Ketuk titik pada peta untuk membuka lokasi kantor di Google Maps.</p>
+  <div class="mapw">
+    <div class="map">
+      <svg viewBox="40 112 660 262" role="img" aria-label="Peta Indonesia dengan lokasi kantor TGP di Jakarta, Makassar, dan Manado">
+        <g id="lands"></g>
+        <path id="rt" class="route" d=""/>
+        <g id="pins"></g>
+      </svg>
+    </div>
+    <div class="kl2" id="kts"></div>
+  </div>
+  <p class="note">Peta ilustrasi, bukan skala. Titik mengarah ke lokasi sebenarnya di Google Maps.</p>
+</div></section>
+
+<section class="kontak" id="kontak"><div class="w">
+  <div class="pw">
+    <img src="aset/alhentho.webp" alt="Alhentho Tadius, Makassar Branch Representative PT Traktor Gemilang Perkasa" width="700" height="1112">
+    <span class="chipf a"><i></i>Siap Membantu Anda</span>
+  </div>
+  <div>
+    <div class="kick" style="color:var(--amber2)">Hubungi Sales</div>
+    <h2>Alhentho Tadius</h2>
+    <div class="role">Makassar Branch Representative · PT. Traktor Gemilang Perkasa</div>
+    <p style="color:#c8d6e3">Belum yakin mesin mana yang cocok? Ceritakan jenis kapal, ukuran, dan kebutuhan Anda. Kami bantu pilihkan mesin Weichai yang paling pas, lengkap dengan penawarannya, langsung dari sales.</p>
+    <div class="kl">
+      <a class="kc wa" href="https://wa.me/6285190008494?text=Halo%20Pak%20Alhentho%2C%20saya%20ingin%20minta%20penawaran%20mesin%20kapal%20Weichai." target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5 14.2c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-3.1-.7a10.6 10.6 0 0 1-4.5-3.9c-.3-.5-1.1-1.6-1.1-3s.7-2 1-2.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6a6 6 0 0 0 2.7 2.4c.3.1.5.1.7-.1l.9-1.1c.2-.2.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.2.1.9-.1 1.4z"/></svg></i><span><small>WhatsApp</small><b>0851 9000 8494</b></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="kc tel" href="tel:085190008494"><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></i><span><small>Telepon</small><b>0851 9000 8494</b></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="kc em" href="mailto:alhentho@pt-tgp.com"><i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i><span><small>Email</small><b>alhentho@pt-tgp.com</b></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="kc web" href="https://www.pttgp.co.id" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i><span><small>Situs Resmi</small><b>www.pttgp.co.id</b></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+
+</div></section>
+</main>
+
+<footer><div class="w">© PT. Traktor Gemilang Perkasa · Distributor Weichai Indonesia · <a href="https://www.pttgp.co.id" target="_blank" rel="noopener">pttgp.co.id</a><br>Halaman sales cabang Makassar. Spesifikasi dapat berubah; hubungi sales untuk data terbaru.</div></footer>
+
+<nav class="float" aria-label="Hubungi sales">
+  <a class="fe" href="mailto:alhentho@pt-tgp.com" aria-label="Email"><span>Email</span><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.5 2L12 12.4 19.5 7z"/></svg></a>
+  <a class="ft" href="tel:085190008494" aria-label="Telepon"><span>Telepon 0851 9000 8494</span><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.25 1z"/></svg></a>
+  <a class="fw" href="https://wa.me/6285190008494?text=Halo%20Pak%20Alhentho%2C%20saya%20ingin%20minta%20penawaran%20mesin%20kapal%20Weichai." target="_blank" rel="noopener" aria-label="WhatsApp"><span>Chat WhatsApp</span><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5 14.2c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-3.1-.7a10.6 10.6 0 0 1-4.5-3.9c-.3-.5-1.1-1.6-1.1-3s.7-2 1-2.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6a6 6 0 0 0 2.7 2.4c.3.1.5.1.7-.1l.9-1.1c.2-.2.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.2.1.9-.1 1.4z"/></svg></a>
+</nav>
+
+<script>
+const U="https://pttgp.co.id/wp-content/uploads/2025/09/Marine-Propulsion-Engine-";
+const K=[
+{n:"Perahu Nelayan, Speedboat, Patroli Ringan",lo:82,hi:250,s:["WP4","WP6","WD10"],t:"Kapal kecil dan cepat, kebutuhan bahan bakar hemat dan bobot mesin ringan."},
+{n:"Kapal Wisata, Phinisi",lo:250,hi:500,s:["WD10","WD12","WP12","WP13"],t:"Kapal wisata dan Phinisi butuh tenaga yang halus dan andal. Untuk kebutuhan listrik kabin dan pendingin, pertimbangkan juga Marine Genset."},
+{n:"Nelayan Menengah, Ferry Cepat Kecil, Kapal Kerja",lo:300,hi:500,s:["WD10","WD12","WP12","WP13"],t:"Tenaga menengah untuk kapal yang beroperasi harian dengan beban sedang."},
+{n:"Tugboat, Kapal Kargo Kecil, Landing Craft",lo:350,hi:1000,s:["X6170","8170","6M33"],t:"Seri medium speed bertenaga besar untuk beban berat dan jam kerja panjang."},
+{n:"Kapal Kargo/Penumpang Menengah, Offshore Support, Tug Besar",lo:1000,hi:1500,s:["12M33"],t:"Kelas tenaga tertinggi untuk kapal besar dan pekerjaan lepas pantai."},
+{n:"Kebutuhan Listrik di Kapal",lo:16,hi:900,u:"kW",s:["Marine Genset"],t:"Genset 16–300 kW untuk kapal kecil–menengah, 400–900 kW untuk kapal besar."}];
+const E=[["WP4","Weichai","High Speed","82–130 PS","Ringkas dan hemat untuk perahu kecil.","h"],["WP6","Weichai","High Speed","140–250 PS","Untuk kapal kecil dan cepat.","h"],["WD10","Weichai","High Speed","190–326 PS","Populer untuk kapal nelayan dan Phinisi.","h"],["WD12","Weichai","High Speed","300–400 PS","Kelas menengah bertenaga stabil.","h"],["WP12","Weichai","High Speed","400–450 PS","Tenaga besar, bobot terjaga.","h"],["WP13","Weichai","High Speed","450–500 PS","Puncak seri high speed.","h"],["X6170","Weichai","Medium Speed","350–835 PS","Tangguh untuk kerja berat.","m"],["8170","Weichai","Medium Speed","600–1000 PS","Delapan silinder, tenaga kelas 1000 PS.","m"],["6M33","Baudouin","Marine Propulsion","550–750 PS","Mesin Baudouin enam silinder untuk kapal bertenaga besar.","m"],["12M33","Baudouin","Marine Propulsion","1000–1500 PS","Baudouin 12 silinder, tenaga kelas 1500 PS.","m"]];
+const G=[["CCFJ16J-W",16,16,"WP2.3CD25E200",23],["CCFJ30J-W",30,37.5,"WP2.3CD40E200",36],["CCFJ50J-W",50,63,"WP4CD66E200",60],["CCFJ75J-W",75,94,"WP4CD100E200",90],["CCFJ100J-W",100,125,"WP6CD132E200",120],["CCFJ150J-W",150,188,"WP10CD200E200",182],["CCFJ200J-W",200,250,"WP10CD264E200",240],["CCFJ250J-W",250,313,"WP12CD317E200",288],["CCFJ300J-W",300,375,"WP13CD385E200",350]];
+const SUP=[["Marine Gearbox","GB","gearbox"],["Auxiliary Engine","AX","auxiliary-engine"],["Propulsion System","PS","propulsion-system"],["Accessories","AC","accessories"],["Spare Parts","SP","spare-parts"]];
+const $=id=>document.getElementById(id);
+const KD="aset/katalog/";
+$("kat").innerHTML=E.map(e=>{const id=e[0].toLowerCase();return `<div class="card rv"><div class="foto" data-s="${e[0]}"><img src="${KD+id}.webp" alt="${e[1]} ${e[0]}" width="800" height="600" loading="lazy" data-fb></div><div class="cb"><span class="badge ${e[5]}">${e[2]}</span><h3>${e[1]} ${e[0]}</h3><div class="ps">${e[3]}</div><p>${e[4]}</p></div></div>`}).join("");
+const kt=$("kat"),mb=$("more"),STEP=4;let shown=STEP,busy=0;
+const lab=()=>{const r=E.length-shown;mb.querySelector("span").textContent=r>0?"Tampilkan Lainnya ("+Math.min(r,STEP)+")":"Tampilkan Lebih Sedikit";mb.setAttribute("aria-expanded",r<=0)};
+const cs=[...kt.children];cs.forEach((c,i)=>c.classList.toggle("hid",i>=shown));lab();
+function go(n){if(busy)return;busy=1;const p=shown,h0=kt.offsetHeight;shown=n;
+ if(n>p){cs.forEach((c,i)=>{if(i>=p&&i<n){c.classList.remove("hid");c.classList.add("in","pop");c.style.animationDelay=(i-p)*90+"ms"}})}
+ else{cs.forEach((c,i)=>{if(i>=n)c.classList.add("hid")})}
+ const h1=kt.offsetHeight;
+ if(n<p){cs.forEach((c,i)=>{if(i>=n&&i<p)c.classList.remove("hid")})}
+ kt.style.overflow="hidden";kt.style.height=h0+"px";kt.offsetHeight;kt.style.transition="height .6s cubic-bezier(.2,.7,.2,1)";kt.style.height=h1+"px";
+ setTimeout(()=>{cs.forEach((c,i)=>{c.classList.toggle("hid",i>=shown);c.classList.remove("pop");c.style.animationDelay=""});kt.style.transition=kt.style.height=kt.style.overflow="";busy=0;lab();if(n<p)$("katalog").scrollIntoView({behavior:"smooth"})},650)}
+mb.onclick=()=>go(shown>=E.length?STEP:Math.min(E.length,shown+STEP));
+$("gs").innerHTML=G.map(g=>`<tr><td><b>${g[0]}*</b></td><td>${g[1]}</td><td>${g[2]}</td><td>${g[3]}</td><td>${g[4]}</td></tr>`).join("");
+$("sup").innerHTML=SUP.map(s=>`<a href="https://pttgp.co.id/itemproduct-category/${s[2]}/" target="_blank" rel="noopener"><i>${s[1]}</i>${s[0]}</a>`).join("");
+document.addEventListener("error",e=>{const t=e.target;if(t.tagName==="IMG"&&t.hasAttribute("data-fb")){if(t.dataset.q){const l=JSON.parse(t.dataset.q);if(l.length){t.src=l.shift();t.dataset.q=JSON.stringify(l);return}}if(t.id==="engimg"){window.noEng=1;t.hidden=true;return}const p=t.parentNode;if(p.classList.contains("foto"))p.classList.add("nofoto");t.remove()}},true);
+const chips=$("chips"),res=$("res");
+const show=i=>{const k=K[i],u=k.u||"PS",max=u=="kW"?900:1500;
+ [...chips.children].forEach((c,j)=>c.setAttribute("aria-pressed",j==i));
+ res.innerHTML=`<div class="kick" style="color:var(--amber2);margin:0">Rekomendasi Awal</div><div class="big">${k.lo}–${k.hi} ${u}</div><div class="bar"><i style="width:${Math.max(6,k.hi/max*100)}%"></i></div><div class="ser">${k.s.map(s=>`<span>${s}</span>`).join("")}</div><p>${k.t}</p><a class="btn btn-wa" href="https://wa.me/6285190008494?text=${encodeURIComponent("Halo Pak Alhentho, saya ada kebutuhan untuk "+(k.u=="kW"?"kebutuhan listrik di kapal (Marine Genset)":(k.n.startsWith("Kapal")?"":"kapal ")+k.n)+". Mohon rekomendasi mesin Weichai dan penawarannya.\n\nNama : \nPerusahaan : \nLokasi Kebutuhan Mesin : ")}" target="_blank" rel="noopener">Tanya untuk Kapal Ini</a><div class="note">Estimasi umum, bukan spesifikasi final.</div>`};
+K.forEach((k,i)=>{const b=document.createElement("button");b.className="chip";b.textContent=k.n;b.onclick=()=>show(i);chips.appendChild(b)});
+show(0);
+/* peta Indonesia (bentuk pulau dari gambar referensi Master) */
+$("lands").innerHTML=`<path class="land" fill-rule="evenodd" d="M415,358 413,362 417,363 419,361ZM375,344 377,348 383,348 393,356 399,356 402,354 402,350 400,349 400,347 395,346 392,342 385,343 383,341 379,341ZM492,331 487,330 479,333 465,333 457,339 449,340 444,344 444,347 440,351 440,354 435,355 435,360 433,362 430,362 428,365 435,365 438,361 436,359 437,357 442,359 448,355 454,355 461,347 466,345 469,341 475,341 483,337 486,337 492,333ZM497,325 499,327 502,326 504,329 509,326 507,324 502,324 500,326ZM387,332 386,333 384,330 379,331 378,327 375,328 373,325 368,326 366,324 362,324 358,329 351,328 346,331 343,327 337,328 337,332 334,332 333,334 335,336 344,335 345,338 352,338 356,340 359,337 362,338 370,335 376,336 381,333 383,335 385,332 386,335ZM464,326 456,325 454,329 448,329 447,327 442,327 440,329 438,326 436,327 435,324 431,323 423,331 420,329 415,329 413,331 410,328 395,326 389,330 389,335 399,335 401,338 404,336 406,338 409,335 425,335 427,333 429,334 431,331 434,333 438,328 440,329 438,331 439,333 443,332 446,329 449,332 451,332 454,329 458,331 463,329ZM528,319 527,321 529,325 531,325 532,321ZM473,320 474,322 478,320 483,322 488,317 484,316 482,318 479,318 476,316ZM556,310 553,311 552,315 549,318 550,322 553,322 557,316ZM324,307 326,309 331,308 329,306ZM189,302 189,304 192,307 197,308 200,306 202,309 205,310 205,314 207,315 209,314 211,316 221,316 229,321 236,318 238,320 242,320 244,318 246,320 253,320 264,327 269,327 272,325 277,328 283,326 288,329 298,327 304,331 309,332 312,335 314,335 314,327 325,334 329,330 333,329 332,326 328,324 315,325 312,318 297,318 293,314 294,312 306,311 310,308 295,306 291,308 289,305 283,306 275,301 271,301 268,298 264,299 263,305 259,308 238,305 233,297 223,296 219,292 215,292 213,294 200,292 198,295 199,298 195,300 193,304ZM402,291 400,291 400,299 404,296 402,294ZM599,285 595,285 595,287 591,290 594,293 594,295 590,295 591,296 589,298 590,303 593,306 595,306 598,300 600,299 600,294 593,292 597,290 600,291ZM579,285 577,285 575,288 575,292 578,289ZM510,259 506,260 505,262 510,262ZM478,254 477,258 482,263 493,264 493,260 497,259 494,253 484,252ZM121,249 119,252 124,256 125,251ZM547,262 547,257 545,254 537,250 534,250 531,247 528,247 523,250 509,249 507,252 506,250 501,252 502,255 507,257 510,254 515,259 519,254 522,259 528,259 531,255 535,259 539,260 541,263ZM219,249 219,251 223,251 224,255 227,253 231,255 234,252 234,250 230,246 225,244 222,244 223,247ZM111,237 110,240 115,242 114,238ZM541,236 541,234 538,232 530,234 531,236 535,236 537,238ZM456,233 456,237 458,238 462,236 464,238 468,238 471,236 481,238 482,234 475,235 469,233ZM100,221 96,224 96,227 98,227 101,232 107,235 108,228ZM610,217 617,222 617,224 624,224 624,222 620,221 618,217ZM179,215 179,218 182,220 182,216ZM95,213 94,220 99,217ZM541,220 551,230 556,228 560,231 562,237 565,240 579,242 575,248 564,245 562,249 568,251 569,254 574,258 572,260 573,266 581,267 583,259 586,256 589,262 592,261 593,265 595,264 605,272 617,273 628,278 631,276 636,281 646,285 647,292 650,296 649,298 655,304 653,306 656,309 657,313 648,314 647,318 639,327 652,326 658,329 658,325 661,324 666,326 672,323 672,327 676,329 680,336 690,341 689,245 687,245 685,241 678,241 668,238 663,235 651,232 645,227 640,227 634,231 633,237 626,238 623,243 617,246 617,251 614,252 613,256 609,256 600,244 597,246 594,244 594,235 597,230 597,226 593,223 594,218 583,217 582,215 579,215 575,212 568,212 560,218 554,219 552,223 548,220 549,218 547,218 546,220ZM181,209 181,213 185,215 189,214 184,209ZM541,211 547,215 550,212 554,214 556,213 555,209 551,209 548,206ZM97,205 97,207 102,207 101,205ZM77,188 77,190 80,191 80,195 82,195 83,198 86,200 89,193 82,186ZM467,185 462,185 457,192 451,196 436,194 435,196 430,193 426,194 422,192 418,194 415,190 408,189 403,197 396,196 391,202 390,208 391,217 384,223 384,237 381,240 381,244 377,246 377,257 380,259 384,258 387,261 387,265 389,267 385,278 384,285 386,288 393,287 400,289 400,284 397,279 400,275 400,267 398,265 401,261 402,255 399,251 403,248 407,248 409,252 409,255 406,258 407,261 416,267 414,271 414,277 419,277 421,279 418,281 419,286 422,287 424,285 427,286 431,284 431,287 435,288 439,284 437,280 440,276 440,273 435,271 437,269 440,270 441,267 432,266 429,261 425,260 427,259 430,253 427,252 427,249 424,248 421,243 416,239 420,237 422,233 426,233 432,230 434,226 434,230 436,232 444,232 443,234 438,234 438,237 442,236 444,233 447,233 445,227 435,226 437,222 443,224 445,221 445,217 443,216 437,216 433,219 427,218 424,221 413,220 412,224 407,228 399,221 396,214 396,210 399,204 404,201 411,205 416,201 425,203 427,201 430,203 435,203 439,201 446,206 448,204 459,202 469,191 469,187ZM516,174 506,176 503,180 502,188 499,190 499,193 502,197 500,200 500,203 503,205 502,213 505,214 511,222 513,221 508,215 508,209 506,204 507,203 512,205 521,205 520,203 516,203 511,198 512,196 518,194 520,186 518,184 510,187 506,179 509,176 511,180 517,179 518,176ZM58,165 56,168 61,170 61,168ZM361,145 354,143 350,144 346,142 338,143 336,145 333,161 327,170 325,176 320,182 319,186 314,186 310,189 304,189 301,186 293,186 284,192 271,192 269,194 264,194 256,186 253,180 251,180 244,189 243,196 241,198 241,203 245,208 244,211 246,214 250,215 246,218 246,222 250,224 249,228 252,229 256,225 258,227 258,231 255,234 255,236 258,239 258,246 261,252 264,250 265,252 279,252 281,249 282,260 285,260 288,257 294,257 300,253 302,255 304,254 306,259 310,259 311,257 317,259 318,267 323,267 328,264 334,263 338,259 340,252 343,250 344,245 346,244 346,240 344,239 345,236 343,234 351,225 353,225 355,221 354,217 359,212 362,198 368,197 370,199 372,197 379,197 379,193 365,182 362,178 367,176 368,173 361,167 360,162 362,159 357,155 359,154 363,156 363,151 359,149ZM49,126 49,133 54,141 65,151 72,153 86,170 88,177 92,178 100,186 106,205 112,207 117,217 121,220 122,228 126,234 128,245 134,249 140,257 143,257 148,262 149,267 153,269 156,273 161,275 164,279 169,281 175,287 174,288 178,293 181,293 182,287 186,292 189,292 190,287 194,291 198,290 198,279 200,276 198,270 200,267 199,259 203,256 203,252 200,250 206,249 209,254 212,245 209,245 205,242 201,231 198,231 198,236 196,239 198,243 201,245 199,249 194,242 185,240 185,237 181,233 182,230 179,223 171,224 166,219 171,214 164,213 166,211 171,211 172,207 168,203 161,201 162,196 158,191 154,191 150,186 146,187 143,184 144,180 142,177 136,179 127,170 122,171 117,166 114,160 103,152 99,151 95,147 93,147 92,142 81,130 65,131 59,126Z"/>`;
+const O=[["Jakarta (Pusat)",213,299,"https://maps.app.goo.gl/coL8t8vbcF8DTa978","Jl. Lingkar Luar Barat Blok Venice B-17, Ruko Golf Lake Residence, Cengkareng, Jakarta Barat 11730",0,"l"],
+["Makassar",390,268,"https://maps.app.goo.gl/qgk4QPgf2VJSm2AK9","Jl. Perintis Kemerdekaan KM. 15, Komp. Ruko Insignia Blok B No. 7, Biringkanaya, Makassar 90242",1,"b"],
+["Manado",460,193,"https://maps.app.goo.gl/f3X1srhCqh63rFEYA","Jl. Ring Road 1 Kawasan Business 8, Ruko B8/71, Paal IV, Tikala, Manado 95129",0,"t"]];
+$("rt").setAttribute("d","M213,299 Q300,330 390,268 Q410,215 460,193");
+$("pins").innerHTML=O.map(o=>{const x=o[1],y=o[2];
+ const lab=o[6]=="l"?`<text x="${x-6}" y="${y+26}" text-anchor="middle">${o[0]}</text>`:o[6]=="b"?`<text x="${x}" y="${y+36}" text-anchor="middle" style="font-size:20px;font-weight:700">${o[0]}</text>`:`<text x="${x-12}" y="${y-12}" text-anchor="end">${o[0]}</text>`;
+ return `<g class="pin${o[5]?" me":""}"><a href="${o[3]}" target="_blank" rel="noopener"><circle class="ring" cx="${x}" cy="${y}" r="${o[5]?13:6}"/><circle class="d" cx="${x}" cy="${y}" r="${o[5]?12:5}"/>${o[5]?`<circle cx="${x}" cy="${y}" r="4.5" fill="#fff"/>`:""}${lab}<title>${o[0]}</title></a></g>`}).join("");
+$("kts").innerHTML=O.map(o=>`<div class="kt${o[5]?" me":""}"><b>${o[0]}${o[5]?" · Cabang Anda":""}</b><span>${o[4]}</span><a href="${o[3]}" target="_blank" rel="noopener">Buka di Google Maps →</a></div>`).join("");
+const bg=$("burger"),nv=document.querySelector(".nav");bg.onclick=()=>{const o=nv.classList.toggle("open");bg.setAttribute("aria-expanded",o)};nv.querySelectorAll("nav a").forEach(a=>a.onclick=()=>{nv.classList.remove("open");bg.setAttribute("aria-expanded",false)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:0,rootMargin:"0px 0px 150px 0px"});
+document.querySelectorAll(".rv,.pill3 div,.janji,.kt,.res").forEach(el=>{el.classList.add("rv");io.observe(el)});
+setTimeout(()=>document.querySelectorAll(".rv").forEach(el=>el.classList.add("in")),2500);
+</script>
+</body>
+</html>
